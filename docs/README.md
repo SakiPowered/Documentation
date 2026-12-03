@@ -1,13 +1,13 @@
 ---
 description: >-
-  A core library plugin for Paper that handles the boilerplate network plugins
+  A core library plugin for Spigot that handles the boilerplate network plugins
   need.
 icon: house
 ---
 
 # Introduction
 
-Kiban (基盤, "foundation") is a core library plugin for [Paper](https://papermc.io). It handles the boilerplate most network plugins need, so your own plugins can stay focused on gameplay.
+Kiban (基盤, "foundation") is a core library plugin for Spigot. It handles the boilerplate most network plugins need, so your own plugins can stay focused on gameplay.
 
 You install Kiban once on the server, and every plugin you write can use its modules: menus, commands, scoreboards, NPCs and more. All text supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html), so `<gold><b>Hello` works everywhere.
 
@@ -36,13 +36,9 @@ The full list of modules:
 
 | Minecraft | Supported |
 | --------- | --------- |
-| 1.21.11   | ✅         |
-| 26.1      | ✅         |
-| 26.2      | ✅         |
-
-{% hint style="warning" %}
-Kiban runs on **Paper** only. Spigot is not supported.
-{% endhint %}
+| 1.21.11   | ✅        |
+| 26.1      | ✅        |
+| 26.2      | ✅        |
 
 ## Where to start
 

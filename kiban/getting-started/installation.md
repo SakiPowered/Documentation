@@ -7,18 +7,19 @@ icon: download
 
 ## Requirements
 
-| Requirement | Notes |
-| --- | --- |
-| [Paper](https://papermc.io/downloads) 1.21.11, 26.1 or 26.2 | Spigot is not supported |
-| Java 21 | |
-| [PacketEvents](https://modrinth.com/plugin/packetevents) ([GitHub](https://github.com/retrooper/packetevents)) | **Required.** Kiban won't load without it |
-| [Apollo](https://lunarclient.dev/apollo/introduction) | Optional. Adds Lunar Client nametags and cooldowns |
-| WorldEdit | Optional |
+| Requirement                                                                                                    | Notes                                              |
+| -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| Minecraft 1.21.11, 26.1 or 26.2                                                                                |
+| Java 21                                                                                                        |                                                    |
+| [PacketEvents](https://modrinth.com/plugin/packetevents) ([GitHub](https://github.com/retrooper/packetevents)) | **Required.** Kiban won't load without it          |
+| [Apollo](https://lunarclient.dev/apollo/introduction)                                                          | Optional. Adds Lunar Client nametags and cooldowns |
+| WorldEdit                                                                                                      | Optional                                           |
 
 ## Server setup
 
 {% stepper %}
 {% step %}
+
 ### Install PacketEvents
 
 Download the Spigot/Paper build of PacketEvents from [Modrinth](https://modrinth.com/plugin/packetevents)
@@ -27,6 +28,7 @@ server's `plugins` folder.
 {% endstep %}
 
 {% step %}
+
 ### Install Kiban
 
 Download the latest `dist` jar from the [Saki repository](https://repo.saki.gg/#/releases/gg/saki/kiban/dist)
@@ -34,6 +36,7 @@ and put it in the same `plugins` folder. You can also [build it yourself](#build
 {% endstep %}
 
 {% step %}
+
 ### Start the server
 
 The console logs which version module Kiban picked, for example:
@@ -70,6 +73,7 @@ Kiban is published to the Saki repository at `https://repo.saki.gg/releases`. Yo
 
 {% tabs %}
 {% tab title="Maven" %}
+
 ```xml
 <repositories>
     <repository>
@@ -87,9 +91,11 @@ Kiban is published to the Saki repository at `https://repo.saki.gg/releases`. Yo
     <scope>provided</scope>
 </dependency>
 ```
+
 {% endtab %}
 
 {% tab title="Gradle (Kotlin)" %}
+
 ```kotlin
 repositories {
     maven {
@@ -102,9 +108,11 @@ dependencies {
     compileOnly("gg.saki.kiban:core:1.0-SNAPSHOT")
 }
 ```
+
 {% endtab %}
 
 {% tab title="Gradle (Groovy)" %}
+
 ```groovy
 repositories {
     maven {
@@ -117,6 +125,7 @@ dependencies {
     compileOnly 'gg.saki.kiban:core:1.0-SNAPSHOT'
 }
 ```
+
 {% endtab %}
 {% endtabs %}
 
@@ -124,12 +133,15 @@ Then tell the server your plugin needs Kiban, so Kiban loads first:
 
 {% tabs %}
 {% tab title="plugin.yml" %}
+
 ```yaml
 depend: [Kiban]
 ```
+
 {% endtab %}
 
 {% tab title="paper-plugin.yml" %}
+
 ```yaml
 dependencies:
   server:
@@ -137,6 +149,7 @@ dependencies:
       load: BEFORE
       required: true
 ```
+
 {% endtab %}
 {% endtabs %}
 

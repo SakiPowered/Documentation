@@ -1,11 +1,11 @@
 ---
-description: A core library plugin for Paper that handles the boilerplate network plugins need.
+description: A core library plugin for Spigot that handles the boilerplate network plugins need.
 icon: cubes
 ---
 
 # Kiban
 
-Kiban (基盤, "foundation") is a core library plugin for [Paper](https://papermc.io). It handles the
+Kiban (基盤, "foundation") is a core library plugin for Spigot. It handles the
 boilerplate most network plugins need, so your own plugins can stay focused on gameplay.
 
 You install Kiban once on the server, and every plugin you write can use its modules: menus,
@@ -28,32 +28,28 @@ commands, scoreboards, NPCs and more. All text supports
 
 The full list of modules:
 
-| Module | What it does |
-| --- | --- |
-| [Boss bars](modules/boss-bars.md) | Global and per-player boss bars, including timed and countdown bars |
-| [Commands](modules/commands.md) | Annotation-based commands with sub-commands, flags and custom parameter types |
+| Module                                 | What it does                                                                                                               |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| [Boss bars](modules/boss-bars.md)      | Global and per-player boss bars, including timed and countdown bars                                                        |
+| [Commands](modules/commands.md)        | Annotation-based commands with sub-commands, flags and custom parameter types                                              |
 | [Entities](modules/entities/README.md) | [NPCs](modules/entities/npcs.md) (Mannequins) and [holograms](modules/entities/holograms.md) (TextDisplay and ItemDisplay) |
-| [Items](modules/items/README.md) | Clickable hotbar [items](modules/items/item.md) and [item layouts](modules/items/item-layout.md) |
-| [Menus](modules/menus/README.md) | Normal, paginated, box, hopper and confirm menus, plus native [dialogs](modules/menus/dialogs.md) |
-| [Nametags](modules/nametags.md) | Per-viewer prefixes and suffixes, with Lunar Client (Apollo) support |
-| [Scoreboard](modules/scoreboard.md) | Sidebar scoreboard with animated titles |
-| [Tablist](modules/tablist.md) | Custom tablist |
-| [Timers](modules/timers/README.md) | [Player timers](modules/timers/player-timers.md) and server-wide [custom timers](modules/timers/custom-timers.md) |
-| [Visibility](modules/visibility.md) | Decide which players can see each other |
-| [Chat prompts](utilities/prompts.md) | Ask a player to type a value in chat |
-| [Utilities](utilities/item-builder.md) | `ItemBuilder`, `ChatUtil`, `TimeUtil` and more |
+| [Items](modules/items/README.md)       | Clickable hotbar [items](modules/items/item.md) and [item layouts](modules/items/item-layout.md)                           |
+| [Menus](modules/menus/README.md)       | Normal, paginated, box, hopper and confirm menus, plus native [dialogs](modules/menus/dialogs.md)                          |
+| [Nametags](modules/nametags.md)        | Per-viewer prefixes and suffixes, with Lunar Client (Apollo) support                                                       |
+| [Scoreboard](modules/scoreboard.md)    | Sidebar scoreboard with animated titles                                                                                    |
+| [Tablist](modules/tablist.md)          | Custom tablist                                                                                                             |
+| [Timers](modules/timers/README.md)     | [Player timers](modules/timers/player-timers.md) and server-wide [custom timers](modules/timers/custom-timers.md)          |
+| [Visibility](modules/visibility.md)    | Decide which players can see each other                                                                                    |
+| [Chat prompts](utilities/prompts.md)   | Ask a player to type a value in chat                                                                                       |
+| [Utilities](utilities/item-builder.md) | `ItemBuilder`, `ChatUtil`, `TimeUtil` and more                                                                             |
 
 ## Supported versions
 
 | Minecraft | Supported |
-| --- | --- |
-| 1.21.11 | ✅ |
-| 26.1 | ✅ |
-| 26.2 | ✅ |
-
-{% hint style="warning" %}
-Kiban runs on **Paper** only. Spigot is not supported.
-{% endhint %}
+| --------- | --------- |
+| 1.21.11   | ✅        |
+| 26.1      | ✅        |
+| 26.2      | ✅        |
 
 ## Where to start
 
