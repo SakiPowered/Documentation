@@ -4,6 +4,7 @@
 
 ## Kiban
 
+- [Home](kiban/README.md)
 - [Getting Started](kiban/getting-started/README.md)
   - [Installation](kiban/getting-started/installation.md)
   - [Core concepts](kiban/getting-started/core-concepts.md)
