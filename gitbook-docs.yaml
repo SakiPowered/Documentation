@@ -14,4 +14,4 @@ site:
           path: kiban
           default: true
           content:
-            directory: ./docs
+            directory: null
