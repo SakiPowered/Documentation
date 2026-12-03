@@ -16,7 +16,7 @@ Welcome to the documentation for SakiPowered projects. Pick a project below to g
 <td><i class="fa-cubes">:cubes:</i></td>
 <td><strong>Kiban</strong></td>
 <td>A core library plugin for Spigot. Menus, commands, NPCs, holograms, scoreboards, tablists, timers and more.</td>
-<td><a href="kiban/kiban/README.md">Kiban</a></td>
+<td><a href="https://docs.saki.gg/kiban/kiban">Kiban</a></td>
 </tr>
 </tbody>
 </table>
