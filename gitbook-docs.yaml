@@ -1,0 +1,18 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: SakiPowered
+  structure:
+    - type: section
+      key: section-1
+      title: SakiPowered
+      path: sakipowered
+      description: ""
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: SakiPowered
+          path: untitled
+          default: true
+          content:
+            directory: null
