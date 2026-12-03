@@ -2,6 +2,8 @@
 
 - [Home](README.md)
 
+## Projects
+
 - [Kiban](kiban/README.md)
   - [Getting Started](kiban/getting-started/README.md)
     - [Installation](kiban/getting-started/installation.md)

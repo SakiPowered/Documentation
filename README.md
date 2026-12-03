@@ -1,18 +1,6 @@
 ---
 description: Documentation for every SakiPowered project, in one place.
 icon: house
-layout:
-  width: wide
-  title:
-    visible: true
-  description:
-    visible: true
-  tableOfContents:
-    visible: false
-  outline:
-    visible: false
-  pagination:
-    visible: false
 ---
 
 # Documentation
