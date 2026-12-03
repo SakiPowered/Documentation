@@ -1,0 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: SakiPowered
+  structure:
+    - type: section
+      key: section-1
+      title: SakiPowered
+      path: sakipowered
+      default: true
+      children:
+        - type: space
+          key: space-kiban
+          title: Kiban
+          path: kiban
+          default: true
+          content:
+            directory: ./docs
