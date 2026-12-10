@@ -12,7 +12,7 @@ site:
         - type: space
           key: space-1
           title: SakiPowered
-          path: untitled
+          path: documentation
           default: true
           content:
-            directory: null
+            directory: ./sakipowered/documentation
